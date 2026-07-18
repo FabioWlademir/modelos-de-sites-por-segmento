@@ -2656,6 +2656,27 @@
         e.target.value = value;
     });
 </script>
-
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+            searchInput.addEventListener('keyup', function() {
+                const filter = this.value.toLowerCase().trim();
+                const blocks = document.querySelectorAll('.segment-block');
+                blocks.forEach(block => {
+                    const title = block.querySelector('.segment-header h3');
+                    if (title) {
+                        const text = title.textContent.toLowerCase();
+                        if (text.includes(filter)) {
+                            block.style.display = '';
+                        } else {
+                            block.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        }
+    });
+</script>
 </body>
 </html>
