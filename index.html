@@ -2571,97 +2571,178 @@
         </form>
     </div>
 </div>
-
+    <!-- ===== SCRIPT FERRAMENTA DE PESQUISA ===== -->
 document.addEventListener('DOMContentLoaded', function() {
+    // ===== BUSCA APRIMORADA =====
     const searchInput = document.getElementById('searchInput');
-    if (!searchInput) return;
-
-    // Calcula a altura total do header fixo + tabs
-    function getOffset() {
-        const header = document.querySelector('header');
-        const tabs = document.querySelector('.segment-tabs');
-        let height = 0;
-        if (header) height += header.offsetHeight;
-        if (tabs) height += tabs.offsetHeight;
-        return height + 20; // margem extra
-    }
-
-    // Mensagem de "nenhum resultado"
-    let noResultsMsg = document.getElementById('noResultsMsg');
-    if (!noResultsMsg) {
-        noResultsMsg = document.createElement('div');
-        noResultsMsg.id = 'noResultsMsg';
-        noResultsMsg.style.display = 'none';
-        noResultsMsg.style.textAlign = 'center';
-        noResultsMsg.style.padding = '40px 20px';
-        noResultsMsg.style.color = '#64748b';
-        noResultsMsg.style.fontSize = '1.1rem';
-        noResultsMsg.innerHTML = '🔍 Nenhum segmento encontrado para "<span id="searchTerm"></span>". Tente outro termo.';
-        const searchBox = document.querySelector('.search-box');
-        if (searchBox) {
-            searchBox.parentNode.insertBefore(noResultsMsg, searchBox.nextSibling);
+    if (searchInput) {
+        function getOffset() {
+            const header = document.querySelector('header');
+            const tabs = document.querySelector('.segment-tabs');
+            let height = 0;
+            if (header) height += header.offsetHeight;
+            if (tabs) height += tabs.offsetHeight;
+            return height + 20;
         }
-    }
 
-    searchInput.addEventListener('keyup', function() {
-        const filter = this.value.toLowerCase().trim();
-        const blocks = document.querySelectorAll('.segment-block');
-        let found = false;
-        let firstVisibleBlock = null;
+        let noResultsMsg = document.getElementById('noResultsMsg');
+        if (!noResultsMsg) {
+            noResultsMsg = document.createElement('div');
+            noResultsMsg.id = 'noResultsMsg';
+            noResultsMsg.style.display = 'none';
+            noResultsMsg.style.textAlign = 'center';
+            noResultsMsg.style.padding = '40px 20px';
+            noResultsMsg.style.color = '#64748b';
+            noResultsMsg.style.fontSize = '1.1rem';
+            noResultsMsg.innerHTML = '🔍 Nenhum segmento encontrado para "<span id="searchTerm"></span>". Tente outro termo.';
+            const searchBox = document.querySelector('.search-box');
+            if (searchBox) {
+                searchBox.parentNode.insertBefore(noResultsMsg, searchBox.nextSibling);
+            }
+        }
 
-        blocks.forEach(block => {
-            const title = block.querySelector('.segment-header h3');
-            if (title) {
-                const text = title.textContent.toLowerCase();
-                if (text.includes(filter) || filter === '') {
+        searchInput.addEventListener('keyup', function() {
+            const filter = this.value.toLowerCase().trim();
+            const blocks = document.querySelectorAll('.segment-block');
+            let found = false;
+            let firstVisibleBlock = null;
+
+            blocks.forEach(block => {
+                let blockHasMatch = false;
+                const cards = block.querySelectorAll('.model-card');
+                cards.forEach(card => {
+                    const cardTitle = card.querySelector('h4')?.textContent.toLowerCase() || '';
+                    const cardDesc = card.querySelector('.model-body p')?.textContent.toLowerCase() || '';
+                    const tags = Array.from(card.querySelectorAll('.model-tags span')).map(el => el.textContent.toLowerCase()).join(' ');
+                    const segmentTitle = block.querySelector('.segment-header h3')?.textContent.toLowerCase() || '';
+
+                    const match = cardTitle.includes(filter) || cardDesc.includes(filter) || tags.includes(filter) || segmentTitle.includes(filter);
+                    if (filter === '' || match) {
+                        card.style.display = '';
+                        blockHasMatch = true;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                if (filter === '' || blockHasMatch) {
                     block.style.display = '';
-                    if (!found) {
+                    if (!found && blockHasMatch) {
                         firstVisibleBlock = block;
                         found = true;
                     }
                 } else {
                     block.style.display = 'none';
                 }
-            }
-        });
+            });
 
-        // Mensagem de nenhum resultado
-        const msg = document.getElementById('noResultsMsg');
-        const termSpan = document.getElementById('searchTerm');
-        if (msg) {
-            if (filter !== '' && !found) {
-                msg.style.display = 'block';
-                if (termSpan) termSpan.textContent = filter;
-            } else {
-                msg.style.display = 'none';
+            const msg = document.getElementById('noResultsMsg');
+            const termSpan = document.getElementById('searchTerm');
+            if (msg) {
+                if (filter !== '' && !found) {
+                    msg.style.display = 'block';
+                    if (termSpan) termSpan.textContent = filter;
+                } else {
+                    msg.style.display = 'none';
+                }
             }
-        }
 
-        // 🔥 ROLAGEM SUAVE – com pequeno atraso para garantir que o DOM foi atualizado
-        if (firstVisibleBlock) {
-            setTimeout(() => {
-                const offset = getOffset();
-                const elementPosition = firstVisibleBlock.getBoundingClientRect().top + window.pageYOffset;
-                window.scrollTo({
-                    top: elementPosition - offset,
-                    behavior: 'smooth'
-                });
-            }, 100); // 100ms é suficiente para o browser reflow
-        } else if (filter !== '' && !found) {
-            // Se nenhum resultado, rola para a mensagem
-            setTimeout(() => {
-                const target = document.getElementById('modelos') || document.querySelector('.search-box');
-                if (target) {
+            if (firstVisibleBlock) {
+                setTimeout(() => {
                     const offset = getOffset();
-                    const elementPosition = target.getBoundingClientRect().top + window.pageYOffset;
+                    const elementPosition = firstVisibleBlock.getBoundingClientRect().top + window.pageYOffset;
                     window.scrollTo({
                         top: elementPosition - offset,
                         behavior: 'smooth'
                     });
-                }
-            }, 100);
+                }, 100);
+            } else if (filter !== '' && !found) {
+                setTimeout(() => {
+                    const target = document.getElementById('modelos') || document.querySelector('.search-box');
+                    if (target) {
+                        const offset = getOffset();
+                        const elementPosition = target.getBoundingClientRect().top + window.pageYOffset;
+                        window.scrollTo({
+                            top: elementPosition - offset,
+                            behavior: 'smooth'
+                        });
+                    }
+                }, 100);
+            }
+        });
+    }
+
+    // ===== CONTADOR ANIMADO =====
+    function animateCounter(id, target, suffix = '') {
+        let current = 0;
+        const el = document.getElementById(id);
+        if (!el) return;
+        const increment = Math.ceil(target / 60);
+        const interval = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+                current = target;
+                clearInterval(interval);
+            }
+            el.textContent = current + suffix;
+        }, 30);
+    }
+
+    const aboutSection = document.getElementById('sobre');
+    let counted = false;
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !counted) {
+                counted = true;
+                animateCounter('counterProjects', 52, '+');
+                animateCounter('counterClients', 48, '+');
+            }
+        });
+    }, { threshold: 0.3 });
+    if (aboutSection) observer.observe(aboutSection);
+
+    // ===== MODAL LEAD MAGNET =====
+    setTimeout(() => {
+        const modal = document.getElementById('leadModal');
+        if (modal) modal.classList.add('active');
+    }, 5000);
+
+    const closeModal = document.getElementById('closeModal');
+    if (closeModal) {
+        closeModal.addEventListener('click', function() {
+            document.getElementById('leadModal').classList.remove('active');
+        });
+    }
+    window.addEventListener('click', function(event) {
+        const modal = document.getElementById('leadModal');
+        if (modal && event.target === modal) {
+            modal.classList.remove('active');
         }
     });
+
+    // ===== FECHAR MENU MOBILE =====
+    const checkbox = document.getElementById('menu-checkbox');
+    const links = document.querySelectorAll('.nav-menu a');
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            if (checkbox) checkbox.checked = false;
+        });
+    });
+
+    // ===== MÁSCARA DE TELEFONE =====
+    const telefoneInput = document.getElementById('telefone');
+    if (telefoneInput) {
+        telefoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 11) value = value.slice(0, 11);
+            if (value.length > 6) {
+                value = '(' + value.slice(0, 2) + ') ' + value.slice(2, 7) + '-' + value.slice(7);
+            } else if (value.length > 2) {
+                value = '(' + value.slice(0, 2) + ') ' + value.slice(2);
+            }
+            e.target.value = value;
+        });
+    }
 });
 </body>
 </html>
