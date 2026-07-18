@@ -1,0 +1,2661 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo de Modelos de Sites para Todos os Segmentos | Fábio Wlademir</title>
+    <meta name="description" content="Catálogo completo com modelos de sites para mais de 20 segmentos: Advocacia, Clínicas, TI, Restaurantes e muito mais. Design moderno e foco em conversão. Peça sua demonstração!" />
+    <meta name="keywords" content="modelos de sites, sites para empresas, sites para academias, sites para clínicas, sites para TI, desenvolvimento web, SEO" />
+    <link rel="canonical" href="https://fabiowlademir.github.io/modelos-por-segmento/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Catálogo de Modelos de Sites para Todos os Segmentos | Fábio Wlademir" />
+    <meta property="og:description" content="Mais de 20 segmentos com modelos exclusivos. Escolha o seu e impulsione sua presença digital." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fabiowlademir.github.io/modelos-por-segmento/" />
+    <meta property="og:image" content="https://fabiowlademir.github.io/assets/og-modelos.jpg" />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        /* ============================================
+                   RESET E VARIÁVEIS - IDENTIDADE PRÓPRIA
+                   ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a3a4a;
+            --primary-light: #2b5b6b;
+            --accent: #e86a5f;
+            --accent-hover: #d45a4f;
+            --gray-50: #f9fafb;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-600: #64748b;
+            --gray-800: #1e293b;
+            --white: #ffffff;
+            --shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.10);
+            --radius: 16px;
+            --transition: 0.25s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--gray-50);
+            color: var(--gray-800);
+            line-height: 1.6;
+            padding-top: 72px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* ===== BOTÕES ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 24px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(232, 106, 95, 0.35);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+        }
+        .btn-outline:hover {
+            background: var(--accent);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-dark {
+            background: var(--primary);
+            color: var(--white);
+        }
+        .btn-dark:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: var(--white);
+        }
+        .btn-whatsapp:hover {
+            background: #1ebe5c;
+            transform: translateY(-2px);
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(26, 58, 74, 0.96);
+            backdrop-filter: blur(12px);
+            border-bottom: 2px solid var(--accent);
+            padding: 12px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            color: var(--white);
+            line-height: 1.1;
+        }
+        .logo .main {
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .logo .main span {
+            color: var(--accent);
+        }
+        .logo .sub {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 400;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+        .nav-menu a {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            border-bottom: 2px solid transparent;
+            padding: 4px 0;
+            transition: var(--transition);
+        }
+        .nav-menu a:hover {
+            color: var(--accent);
+            border-bottom-color: var(--accent);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+        .menu-toggle span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--white);
+            transition: var(--transition);
+        }
+        #menu-checkbox {
+            display: none;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            padding: 80px 0 90px;
+            text-align: center;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 5vw, 3.6rem);
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+        .hero h1 span {
+            color: var(--accent);
+        }
+        .hero p {
+            font-size: clamp(1rem, 1.3vw, 1.2rem);
+            max-width: 700px;
+            margin: 0 auto 28px;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 300;
+        }
+        .hero .badge {
+            display: inline-block;
+            background: rgba(232, 106, 95, 0.2);
+            border: 1px solid var(--accent);
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+            margin-bottom: 16px;
+        }
+        .cta-group {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ===== TABS DE NAVEGAÇÃO ===== */
+        .segment-tabs {
+            background: var(--white);
+            border-bottom: 1px solid var(--gray-200);
+            padding: 16px 0;
+            position: sticky;
+            top: 72px;
+            z-index: 500;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+        .segment-tabs .container {
+            display: flex;
+            gap: 8px 20px;
+            flex-wrap: nowrap;
+        }
+        .segment-tabs a {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gray-600);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 4px 0;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+        .segment-tabs a:hover {
+            color: var(--primary);
+            border-bottom-color: var(--accent);
+        }
+
+        /* ===== CAMPO DE BUSCA ===== */
+        .search-box {
+            max-width: 500px;
+            margin: 0 auto 40px;
+            position: relative;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 14px 20px;
+            border: 2px solid var(--gray-200);
+            border-radius: 50px;
+            font-size: 1rem;
+            background: var(--white);
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px rgba(232, 106, 95, 0.15);
+        }
+        .search-box input::placeholder {
+            color: var(--gray-600);
+            opacity: 0.7;
+        }
+
+        /* ===== SEÇÕES ===== */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            margin: 10px auto 0;
+        }
+        .section-sub {
+            text-align: center;
+            color: var(--gray-600);
+            max-width: 600px;
+            margin: 0 auto 40px;
+            font-size: 0.95rem;
+        }
+
+        .bg-light {
+            background: var(--white);
+        }
+
+        /* ===== BLOCOS DE SEGMENTOS ===== */
+        .segment-block {
+            margin-bottom: 64px;
+            scroll-margin-top: 140px;
+        }
+        .segment-block:last-of-type {
+            margin-bottom: 0;
+        }
+
+        .segment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 6px;
+        }
+        .segment-header i {
+            font-size: 2rem;
+            color: var(--accent);
+            width: 40px;
+            text-align: center;
+        }
+        .segment-header h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .segment-desc {
+            color: var(--gray-600);
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+            padding-left: 52px;
+        }
+
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+        }
+
+        .model-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+        .model-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent);
+        }
+
+        .model-preview {
+            padding: 28px 20px 18px;
+            color: var(--white);
+            min-height: 160px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-bottom: 3px solid var(--accent);
+            position: relative;
+            background-size: cover;
+            background-position: center;
+        }
+        .model-preview .model-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: var(--accent);
+            color: var(--white);
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 2px 12px;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+        .model-preview h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+        .model-preview .model-sub {
+            font-size: 0.8rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+        .model-preview .model-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        .model-preview .model-tags span {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .model-body {
+            padding: 18px 20px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .model-body p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            margin-bottom: 14px;
+            flex: 1;
+        }
+        .model-body .btn {
+            align-self: flex-start;
+            font-size: 0.7rem;
+            padding: 6px 18px;
+        }
+
+        /* ===== CARDS DE PROJETOS EXISTENTES ===== */
+        .project-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+            margin: 30px 0 20px;
+        }
+        .project-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px 20px;
+            border: 1px solid var(--gray-200);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent);
+        }
+        .project-card .project-icon {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+        .project-card h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        .project-card p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            margin-bottom: 12px;
+            flex: 1;
+        }
+        .project-card .btn {
+            align-self: flex-start;
+            font-size: 0.7rem;
+            padding: 6px 18px;
+        }
+
+        /* ===== SOBRE ===== */
+        .about-mini {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 32px 40px;
+            border-radius: var(--radius);
+            border-left: 6px solid var(--accent);
+            flex-wrap: wrap;
+        }
+        .about-mini img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            flex-shrink: 0;
+        }
+        .about-mini .info h4 {
+            font-size: 1.3rem;
+            margin-bottom: 2px;
+        }
+        .about-mini .info p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+            max-width: 600px;
+        }
+        .about-mini .info .tag {
+            display: inline-block;
+            background: rgba(232, 106, 95, 0.2);
+            border: 1px solid var(--accent);
+            padding: 2px 14px;
+            border-radius: 40px;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+            margin-top: 6px;
+        }
+        .about-mini .counter {
+            display: flex;
+            gap: 32px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+        .about-mini .counter-item {
+            text-align: center;
+            background: rgba(255,255,255,0.05);
+            padding: 8px 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        .about-mini .counter-item .number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+            line-height: 1.2;
+        }
+        .about-mini .counter-item .label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* ===== CONTATO ===== */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .contact-info h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+        .contact-info .info-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+        }
+        .contact-info .info-item i {
+            color: var(--accent);
+            width: 22px;
+            margin-top: 4px;
+        }
+        .contact-info .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .contact-info .social-links a {
+            color: var(--primary);
+            font-size: 1.3rem;
+            transition: var(--transition);
+        }
+        .contact-info .social-links a:hover {
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 28px 32px;
+            border-radius: var(--radius);
+            border: 1px solid var(--gray-200);
+            box-shadow: var(--shadow);
+        }
+        .contact-form .form-group {
+            margin-bottom: 14px;
+        }
+        .contact-form label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 4px;
+            color: var(--primary);
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            background: var(--gray-50);
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(232, 106, 95, 0.15);
+        }
+        .contact-form textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        /* ===== MODAL LEAD MAGNET ===== */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+            align-items: center;
+            justify-content: center;
+        }
+        .modal.active {
+            display: flex;
+        }
+        .modal-content {
+            background: var(--white);
+            max-width: 480px;
+            width: 90%;
+            padding: 40px 32px;
+            border-radius: var(--radius);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            text-align: center;
+        }
+        .modal-content .close {
+            position: absolute;
+            top: 12px;
+            right: 20px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--gray-600);
+            transition: var(--transition);
+        }
+        .modal-content .close:hover {
+            color: var(--accent);
+        }
+        .modal-content h3 {
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .modal-content p {
+            color: var(--gray-600);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        .modal-content input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--gray-200);
+            border-radius: 8px;
+            font-size: 1rem;
+            margin-bottom: 12px;
+            transition: var(--transition);
+        }
+        .modal-content input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(232, 106, 95, 0.15);
+        }
+        .modal-content .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            padding: 40px 0 20px;
+            border-top: 4px solid var(--accent);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 24px;
+        }
+        .footer-grid h5 {
+            color: var(--white);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        .footer-grid a {
+            color: #94a3b8;
+            display: block;
+            padding: 3px 0;
+            transition: var(--transition);
+            font-size: 0.85rem;
+        }
+        .footer-grid a:hover {
+            color: var(--accent);
+        }
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 20px;
+            font-size: 0.75rem;
+        }
+        .footer-bottom .credit {
+            margin-top: 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .footer-bottom .credit a {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* ===== WHATSAPP FLOAT ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #25d366;
+            color: var(--white);
+            padding: 14px 22px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            animation: pulse-wpp 2s infinite;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.04);
+            background: #1ebe5c;
+        }
+
+        @keyframes pulse-wpp {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+            70% { transform: scale(1.02); box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* ===== BLOG LINK ===== */
+        .blog-link-box {
+            background: var(--gray-100);
+            border-radius: var(--radius);
+            padding: 20px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 32px 0 16px;
+            border: 1px solid var(--gray-200);
+        }
+        .blog-link-box span {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        .blog-link-box a {
+            color: var(--accent);
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .blog-link-box a:hover {
+            color: var(--accent-hover);
+        }
+
+        /* ===== RESPONSIVO ===== */
+        @media (max-width: 992px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .about-mini {
+                flex-direction: column;
+                text-align: center;
+                padding: 28px 20px;
+            }
+            .about-mini .info p {
+                max-width: 100%;
+            }
+            .segment-desc {
+                padding-left: 0;
+            }
+            .segment-header {
+                justify-content: center;
+            }
+            .about-mini .counter {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding-top: 64px;
+            }
+            header {
+                padding: 10px 0;
+            }
+            .menu-toggle {
+                display: flex;
+            }
+            .nav-menu {
+                position: fixed;
+                top: 64px;
+                right: -100%;
+                background: rgba(26, 58, 74, 0.98);
+                flex-direction: column;
+                width: 100%;
+                height: calc(100vh - 64px);
+                padding: 32px 24px;
+                gap: 20px;
+                transition: right 0.3s ease;
+                border-top: 1px solid var(--accent);
+                align-items: center;
+                justify-content: flex-start;
+            }
+            .nav-menu a {
+                font-size: 1rem !important;
+                border-bottom: none !important;
+            }
+            #menu-checkbox:checked ~ .nav-menu {
+                right: 0;
+            }
+            #menu-checkbox:checked ~ .menu-toggle span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+            #menu-checkbox:checked ~ .menu-toggle span:nth-child(2) {
+                opacity: 0;
+            }
+            #menu-checkbox:checked ~ .menu-toggle span:nth-child(3) {
+                transform: rotate(-45deg) translate(6px, -6px);
+            }
+
+            .hero {
+                padding: 60px 0 70px;
+            }
+            section {
+                padding: 40px 0;
+            }
+            .models-grid {
+                grid-template-columns: 1fr;
+            }
+            .project-cards {
+                grid-template-columns: 1fr;
+            }
+            .segment-tabs {
+                top: 64px;
+                padding: 10px 0;
+            }
+            .segment-tabs .container {
+                gap: 4px 14px;
+            }
+            .segment-tabs a {
+                font-size: 0.65rem;
+            }
+            .whatsapp-float {
+                padding: 12px 18px;
+                font-size: 0.8rem;
+                bottom: 16px;
+                right: 16px;
+            }
+            .whatsapp-float span {
+                display: none;
+            }
+            .blog-link-box {
+                flex-direction: column;
+                text-align: center;
+            }
+            .search-box {
+                padding: 0 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-form {
+                padding: 20px;
+            }
+            .about-mini img {
+                width: 70px;
+                height: 70px;
+            }
+            .about-mini .counter {
+                gap: 16px;
+            }
+            .about-mini .counter-item {
+                padding: 6px 14px;
+            }
+            .about-mini .counter-item .number {
+                font-size: 1.5rem;
+            }
+            .modal-content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="container nav-container">
+        <a href="#" class="logo">
+            <span class="main">Fábio <span>Wlademir</span></span>
+            <span class="sub">Modelos por Segmento</span>
+        </a>
+
+        <input type="checkbox" id="menu-checkbox" />
+        <label for="menu-checkbox" class="menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </label>
+
+        <ul class="nav-menu">
+            <li><a href="#segmentos">Segmentos</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="https://f2ti.blogspot.com/" target="_blank" class="btn btn-dark" style="padding:6px 16px;font-size:0.7rem;"><i class="fas fa-blog"></i> Blog</a></li>
+            <li><a href="https://wa.me/5551998883187" target="_blank" class="btn btn-whatsapp" style="padding:6px 16px;font-size:0.7rem;"><i class="fab fa-whatsapp"></i> Fale agora</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="badge"><i class="fas fa-layer-group"></i> Mais de 20 segmentos</div>
+        <h1>Modelos de sites <span>para qualquer negócio</span></h1>
+        <p>Escolha entre dezenas de templates prontos, personalizáveis e otimizados para conversão. Design moderno, responsivo e com foco no seu público.</p>
+        <div class="cta-group">
+            <a href="#segmentos" class="btn btn-primary"><i class="fas fa-th-large"></i> Explorar segmentos</a>
+            <a href="https://wa.me/5551998883187" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Falar com especialista</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TABS DE NAVEGAÇÃO ===== -->
+<div class="segment-tabs" id="segmentos">
+    <div class="container">
+        <a href="#projetos">Projetos</a>
+        <a href="#academias">Academias</a>
+        <a href="#clinicas">Clínicas</a>
+        <a href="#ti">Tecnologia</a>
+        <a href="#imoveis">Imóveis</a>
+        <a href="#restaurantes">Restaurantes</a>
+        <a href="#barbearias">Barbearias</a>
+        <a href="#energia">Energia</a>
+        <a href="#construcao">Construção</a>
+        <a href="#escolas">Educação</a>
+        <a href="#petshop">Pet Shop</a>
+        <a href="#oficinas">Oficinas</a>
+        <a href="#consultorias">Consultorias</a>
+        <a href="#marketing">Marketing</a>
+        <a href="#saude">Saúde</a>
+        <a href="#beleza">Beleza</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#transporte">Transporte</a>
+        <a href="#comercio">Comércio</a>
+        <a href="#industria">Indústria</a>
+        <a href="#autonomos">Autônomos</a>
+        <a href="#organizacoes">Organizações</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#limpeza">Limpeza</a>
+        <a href="#agro">Agro</a>
+        <a href="#telecom">Telecom</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#nicho">Alto valor</a>
+    </div>
+</div>
+
+<!-- ===== SEÇÃO PRINCIPAL ===== -->
+<section id="modelos">
+    <div class="container">
+
+        <!-- Link para o blog -->
+        <div class="blog-link-box">
+            <span><i class="fas fa-blog"></i> Acompanhe também meu blog com dicas e novidades:</span>
+            <a href="https://f2ti.blogspot.com/" target="_blank">f2ti.blogspot.com <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Campo de busca -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Buscar por segmento (ex: academia, clínica, restaurante...)" />
+        </div>
+
+        <!-- ===== CARDS DE PROJETOS JÁ ENTREGUES ===== -->
+        <div id="projetos" style="scroll-margin-top: 140px;">
+            <h2 class="section-title">Projetos <span>entregues</span></h2>
+            <p class="section-sub">Sites reais desenvolvidos para clientes, com design exclusivo e foco em resultado.</p>
+
+            <div class="project-cards">
+                <!-- Advocacia -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-gavel"></i></div>
+                    <h4>Advocacia &amp; Jurídico</h4>
+                    <p>Modelos para escritórios, Lawtechs e grupos de pesquisa. Inclui LGPD, SEO e identidade visual.</p>
+                    <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px;">
+                        <a href="https://fabiowlademir.github.io/sites-para-advocacia/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">Catálogo</a>
+                        <a href="https://fabiowlademir.github.io/teoriadodireito/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">Teoria do Direito</a>
+                        <a href="https://fabiowlademir.github.io/direito-ao-esquecimento/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">Direito ao Esquecimento</a>
+                        <a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">Simulados Direito</a>
+                    </div>
+                    <a href="https://fabiowlademir.github.io/sites-para-advocacia/" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Ver projetos</a>
+                </div>
+
+                <!-- Contabilidade -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-calculator"></i></div>
+                    <h4>Contabilidade &amp; Finanças</h4>
+                    <p>Modelos para contadores, consultores financeiros e escritórios de contabilidade.</p>
+                    <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px;">
+                        <a href="https://fabiowlademir.github.io/sites-para-contabilidade/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">Catálogo</a>
+                    </div>
+                    <a href="https://fabiowlademir.github.io/sites-para-contabilidade/" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Ver projetos</a>
+                </div>
+
+                <!-- Eventos Esportivos -->
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-futbol"></i></div>
+                    <h4>Eventos Esportivos</h4>
+                    <p>Plataforma para organização de eventos esportivos, com inscrições, cronograma e resultados.</p>
+                    <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px;">
+                        <a href="https://fabiowlademir.github.io/ad-sports-eventos/" target="_blank" style="font-size:0.7rem; background:var(--gray-100); padding:2px 10px; border-radius:20px;">AD Sports</a>
+                    </div>
+                    <a href="https://fabiowlademir.github.io/ad-sports-eventos/" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Ver projeto</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- ACADEMIAS, ESPORTES & BEM-ESTAR          -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="academias">
+            <div class="segment-header">
+                <i class="fas fa-dumbbell"></i>
+                <h3>Academias, Esportes &amp; Bem-estar</h3>
+            </div>
+            <p class="segment-desc">Modelos energéticos, com chamadas para ação, integração com redes sociais e espaço para planos, horários e depoimentos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a2e, #16213e), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80') center/cover;">
+                        <span class="model-badge">Energia</span>
+                        <h4>Academia 01</h4>
+                        <div class="model-sub">Fitness &amp; Performance</div>
+                        <div class="model-tags"><span>Preto</span><span>Laranja</span><span>Ousado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Ideal para academias de crossfit e alto desempenho. Layout dinâmico com destaque para planos e evolução do aluno.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d6a4f, #52b788), url('https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#52b788;color:#0f172a;">Bem-estar</span>
+                        <h4>Academia 02</h4>
+                        <div class="model-sub">Yoga &amp; Pilates</div>
+                        <div class="model-tags"><span>Verde</span><span>Areia</span><span>Calmo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Perfeito para estúdios de yoga e pilates. Cores terrosas, tipografia leve e espaço para depoimentos de alunos.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0f0c29, #302b63), url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#6c5ce7;color:#fff;">Moderna</span>
+                        <h4>Academia 03</h4>
+                        <div class="model-sub">Studio Premium</div>
+                        <div class="model-tags"><span>Roxo</span><span>Branco</span><span>Elegante</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com gradiente roxo. Foco em serviços premium, planos e depoimentos de clientes. Ideal para studios de luxo.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- CLÍNICAS MÉDICAS & SAÚDE                -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="clinicas">
+            <div class="segment-header">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Clínicas Médicas &amp; Saúde</h3>
+            </div>
+            <p class="segment-desc">Modelos que transmitem confiança, acolhimento e profissionalismo. Com agendamento online, especialidades e depoimentos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80') center/cover;">
+                        <span class="model-badge">Clássica</span>
+                        <h4>Clínica 01</h4>
+                        <div class="model-sub">Medicina Geral</div>
+                        <div class="model-tags"><span>Azul marinho</span><span>Branco</span><span>Confiável</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout tradicional com paleta institucional. Ideal para clínicas multiespecialidades e hospitais. Transmite segurança e credibilidade.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #4a6fa5, #6b8cae), url('https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#6b8cae;color:#fff;">Acolhedora</span>
+                        <h4>Clínica 02</h4>
+                        <div class="model-sub">Saúde Mental</div>
+                        <div class="model-tags"><span>Azul claro</span><span>Verde água</span><span>Calmo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design suave e humanizado. Perfeito para psicólogos, psiquiatras e clínicas de bem-estar emocional. Transmite acolhimento.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d2a4a, #4a3f6b), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#9b59b6;color:#fff;">Especializada</span>
+                        <h4>Clínica 03</h4>
+                        <div class="model-sub">Odontologia &amp; Estética</div>
+                        <div class="model-tags"><span>Roxo</span><span>Dourado</span><span>Premium</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Visual sofisticado com toques dourados. Ideal para odontologia, dermatologia e clínicas de estética. Comunica excelência e cuidado.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- EMPRESAS DE TECNOLOGIA & TI              -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="ti">
+            <div class="segment-header">
+                <i class="fas fa-code"></i>
+                <h3>Empresas de Tecnologia &amp; TI</h3>
+            </div>
+            <p class="segment-desc">Modelos modernos, com identidade digital forte, áreas para serviços, cases e integração com ferramentas de desenvolvimento.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0a192f, #172a45), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#64ffda;color:#0a192f;">Startup</span>
+                        <h4>TI 01</h4>
+                        <div class="model-sub">Desenvolvimento Ágil</div>
+                        <div class="model-tags"><span>Dark</span><span>Ciano</span><span>Inovador</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Visual escuro com detalhes em ciano. Foco em startups, desenvolvimento de software e inovação. Perfeito para empresas disruptivas.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a2e, #2d2d44), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e94560;color:#fff;">Corporativo</span>
+                        <h4>TI 02</h4>
+                        <div class="model-sub">Infraestrutura &amp; Cloud</div>
+                        <div class="model-tags"><span>Cinza</span><span>Vermelho</span><span>Seguro</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design institucional com forte presença de serviços de infraestrutura, cloud e segurança da informação. Transmite solidez e confiança.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80') center/cover; color: #1a1a2e;">
+                        <span class="model-badge" style="background:#2d2d44;color:#fff;">Agência</span>
+                        <h4>TI 03</h4>
+                        <div class="model-sub" style="color:#333;">Marketing &amp; Dev</div>
+                        <div class="model-tags"><span>Branco</span><span>Azul</span><span>Clean</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout limpo e moderno, ideal para agências digitais, consultorias de marketing e desenvolvimento web. Foco em portfólio e cases.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- IMÓVEIS                                   -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="imoveis">
+            <div class="segment-header">
+                <i class="fas fa-building"></i>
+                <h3>Imobiliárias, Corretores &amp; Condomínios</h3>
+            </div>
+            <p class="segment-desc">Modelos com foco em vitrine de imóveis, buscas avançadas, destaque para lançamentos e integração com mapas.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80') center/cover;">
+                        <span class="model-badge">Luxo</span>
+                        <h4>Imobiliária 01</h4>
+                        <div class="model-sub">Lançamentos Premium</div>
+                        <div class="model-tags"><span>Azul</span><span>Dourado</span><span>Exclusivo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design refinado com ênfase em empreendimentos de alto padrão e galeria de fotos. Atrai compradores exigentes.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Corretor</span>
+                        <h4>Imobiliária 02</h4>
+                        <div class="model-sub">Corretor de Imóveis</div>
+                        <div class="model-tags"><span>Laranja</span><span>Branco</span><span>Pessoal</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Focado no profissional corretor, com área de destaque para contato e portfólio de imóveis. Humaniza o atendimento.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e2a36, #2d3f4f), url('https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Condomínio</span>
+                        <h4>Imobiliária 03</h4>
+                        <div class="model-sub">Condomínios &amp; Loteamentos</div>
+                        <div class="model-tags"><span>Verde</span><span>Cinza</span><span>Organizado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Ideal para incorporadoras e loteadoras, com destaque para plantas e diferenciais do condomínio. Transmite organização e qualidade.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- RESTAURANTES & GASTRONOMIA               -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="restaurantes">
+            <div class="segment-header">
+                <i class="fas fa-utensils"></i>
+                <h3>Restaurantes &amp; Gastronomia</h3>
+            </div>
+            <p class="segment-desc">Modelos apetitosos, com cardápio digital, integração com delivery, reservas e galeria de pratos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #3b1f0b, #5a2d14), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">Gourmet</span>
+                        <h4>Restaurante 01</h4>
+                        <div class="model-sub">Alta Gastronomia</div>
+                        <div class="model-tags"><span>Marrom</span><span>Dourado</span><span>Elegante</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com foco em experiências gastronômicas, ideal para restaurantes finos. Valoriza a apresentação dos pratos.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e2b2c, #2f4042), url('https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Hamburgueria</span>
+                        <h4>Restaurante 02</h4>
+                        <div class="model-sub">Casual &amp; Delivery</div>
+                        <div class="model-tags"><span>Vermelho</span><span>Preto</span><span>Descontraído</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout descontraído com destaque para delivery, promoções e cardápio digital. Perfeito para hamburguerias e fast-food.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Cafeteria</span>
+                        <h4>Restaurante 03</h4>
+                        <div class="model-sub">Café &amp; Confeitaria</div>
+                        <div class="model-tags"><span>Azul</span><span>Bege</span><span>Aconchegante</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Ambiente acolhedor com espaço para cardápio de cafés, doces e salgados, além de depoimentos. Atrai amantes de café.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- BARBEARIAS & SALÕES DE BELEZA            -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="barbearias">
+            <div class="segment-header">
+                <i class="fas fa-cut"></i>
+                <h3>Barbearias &amp; Salões de Beleza</h3>
+            </div>
+            <p class="segment-desc">Modelos com estilo, galeria de trabalhos, agendamento online e depoimentos de clientes.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a1a, #2d2d2d), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#c0392b;color:#fff;">Clássica</span>
+                        <h4>Barbearia 01</h4>
+                        <div class="model-sub">Estilo Tradicional</div>
+                        <div class="model-tags"><span>Preto</span><span>Vermelho</span><span>Masculino</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Visual robusto com referências à cultura de barbearia, ideal para um público masculino fiel. Ambiente vintage e autêntico.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2c1b1b, #4a2a2a), url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#2c1b1b;">Premium</span>
+                        <h4>Barbearia 02</h4>
+                        <div class="model-sub">Experiência VIP</div>
+                        <div class="model-tags"><span>Bordô</span><span>Dourado</span><span>Luxo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com paleta escura e detalhes dourados, focando em serviços premium. Atrai clientes exigentes.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0), url('https://images.unsplash.com/photo-1560066984-0d5d2a0f3b3a?w=600&q=80') center/cover; color: #1a1a1a;">
+                        <span class="model-badge" style="background:#8e44ad;color:#fff;">Moderno</span>
+                        <h4>Barbearia 03</h4>
+                        <div class="model-sub" style="color:#333;">Estúdio Contemporâneo</div>
+                        <div class="model-tags"><span>Branco</span><span>Roxo</span><span>Clean</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout limpo e moderno, com ênfase em serviços, equipe e agendamento online. Ideal para novos conceitos de barbearia.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- ENERGIA SOLAR                            -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="energia">
+            <div class="segment-header">
+                <i class="fas fa-sun"></i>
+                <h3>Energia Solar &amp; Sustentabilidade</h3>
+            </div>
+            <p class="segment-desc">Modelos com foco em soluções sustentáveis, cálculo de economia, cases e certificações.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a3a, #2b5a4a), url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#1e3a3a;">Eco</span>
+                        <h4>Solar 01</h4>
+                        <div class="model-sub">Instalação Residencial</div>
+                        <div class="model-tags"><span>Verde</span><span>Amarelo</span><span>Sustentável</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design clean com cores que remetem à natureza, ideal para empresas de instalação solar residencial. Destaque para economia e sustentabilidade.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0b1a2b, #1a2f44), url('https://images.unsplash.com/photo-1559302507-50c7a3d2b5c5?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Corporativo</span>
+                        <h4>Solar 02</h4>
+                        <div class="model-sub">Empresas &amp; Indústrias</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Profissional</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Visual institucional com ênfase em grandes projetos, ROI e cases de sucesso. Atrai clientes empresariais e industriais.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">Consultoria</span>
+                        <h4>Solar 03</h4>
+                        <div class="model-sub">Engenharia &amp; Consultoria</div>
+                        <div class="model-tags"><span>Laranja</span><span>Cinza</span><span>Técnico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Focado em serviços de engenharia e consultoria, com destaque para diferenciais técnicos e certificações. Posiciona como especialista.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- CONSTRUÇÃO & ENGENHARIA                  -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="construcao">
+            <div class="segment-header">
+                <i class="fas fa-hard-hat"></i>
+                <h3>Construção, Engenharia &amp; Reformas</h3>
+            </div>
+            <p class="segment-desc">Modelos robustos, com portfólio de obras, serviços, orçamentos e equipe técnica.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a2a;">Obras</span>
+                        <h4>Construção 01</h4>
+                        <div class="model-sub">Construção Civil</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Cinza</span><span>Robusto</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout com forte presença de obras e projetos, ideal para construtoras e incorporadoras. Transmite solidez e capacidade.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e2b3a, #2c3d4e), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Engenharia</span>
+                        <h4>Construção 02</h4>
+                        <div class="model-sub">Engenharia Civil</div>
+                        <div class="model-tags"><span>Vermelho</span><span>Branco</span><span>Técnico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sóbrio com ênfase em serviços de engenharia, projetos e laudos técnicos. Passa credibilidade e precisão.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #3b2a1a, #5a3f2a), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Reformas</span>
+                        <h4>Construção 03</h4>
+                        <div class="model-sub">Reformas &amp; Acabamentos</div>
+                        <div class="model-tags"><span>Marrom</span><span>Verde</span><span>Personalizado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Focado em reformas residenciais e comerciais, com galeria de antes e depois. Mostra a transformação e atrai proprietários.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- ESCOLAS & EDUCAÇÃO                       -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="escolas">
+            <div class="segment-header">
+                <i class="fas fa-school"></i>
+                <h3>Escolas, Cursos &amp; Educação</h3>
+            </div>
+            <p class="segment-desc">Modelos com calendário, grades curriculares, corpo docente, matrículas e integração com plataformas EAD.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a4a, #2a3f6a), url('https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Infantil</span>
+                        <h4>Escola 01</h4>
+                        <div class="model-sub">Educação Infantil</div>
+                        <div class="model-tags"><span>Azul</span><span>Amarelo</span><span>Lúdico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design colorido e acolhedor, perfeito para escolas de educação infantil e fundamental. Atrai famílias e transmite cuidado.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1523050854058-8df90110c7f1?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">Cursos</span>
+                        <h4>Escola 02</h4>
+                        <div class="model-sub">Cursos Livres &amp; Técnicos</div>
+                        <div class="model-tags"><span>Laranja</span><span>Cinza</span><span>Dinâmico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em cursos profissionalizantes, com destaque para grade, instrutores e depoimentos. Posiciona como centro de excelência.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#9b59b6;color:#fff;">EAD</span>
+                        <h4>Escola 03</h4>
+                        <div class="model-sub">Ensino a Distância</div>
+                        <div class="model-tags"><span>Roxo</span><span>Branco</span><span>Digital</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout moderno para plataformas de ensino EAD, com áreas para aulas, materiais e suporte. Ideal para instituições que investem em tecnologia.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- PET SHOP                                 -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="petshop">
+            <div class="segment-header">
+                <i class="fas fa-paw"></i>
+                <h3>Pet Shops, Clínicas Veterinárias &amp; Serviços para Animais</h3>
+            </div>
+            <p class="segment-desc">Modelos carismáticos, com serviços, produtos, depoimentos de tutores e integração com agenda.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4a3a, #4a6b5a), url('https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#2d4a3a;">Pet Shop</span>
+                        <h4>Pet 01</h4>
+                        <div class="model-sub">Loja &amp; Banho</div>
+                        <div class="model-tags"><span>Verde</span><span>Amarelo</span><span>Alegre</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design divertido com destaque para produtos, serviços de banho e tosa, e depoimentos. Conquista tutores apaixonados.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Clínica</span>
+                        <h4>Pet 02</h4>
+                        <div class="model-sub">Clínica Veterinária</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Confiável</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout profissional com ênfase em serviços veterinários, equipe e emergências. Transmite segurança e cuidado com os animais.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #4a2a3a, #6b3f52), url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Hotel</span>
+                        <h4>Pet 03</h4>
+                        <div class="model-sub">Hotel &amp; Creche</div>
+                        <div class="model-tags"><span>Rosa</span><span>Cinza</span><span>Acolhedor</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Focado em hotéis e creches para pets, com galeria de espaços e depoimentos de clientes. Mostra acolhimento e estrutura.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- OFICINAS MECÂNICAS                       -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="oficinas">
+            <div class="segment-header">
+                <i class="fas fa-tools"></i>
+                <h3>Oficinas Mecânicas &amp; Automotivo</h3>
+            </div>
+            <p class="segment-desc">Modelos com serviços, orçamento online, galeria de trabalhos e diferenciais técnicos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a1a, #2d2d2d), url('https://images.unsplash.com/photo-1487754180451-c456f7195ec9?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Mecânica</span>
+                        <h4>Oficina 01</h4>
+                        <div class="model-sub">Mecânica Geral</div>
+                        <div class="model-tags"><span>Preto</span><span>Vermelho</span><span>Robusto</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design forte e direto, com destaque para serviços, diagnósticos e orçamentos. Atrai motoristas que buscam confiança.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1536590158208-e9d0b1cbfb32?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Especializada</span>
+                        <h4>Oficina 02</h4>
+                        <div class="model-sub">Auto Elétrica &amp; Injeção</div>
+                        <div class="model-tags"><span>Azul</span><span>Amarelo</span><span>Técnico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em serviços especializados, com área para diagnóstico e peças de reposição. Destaca expertise técnica.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d2d2d, #4a4a4a), url('https://images.unsplash.com/photo-1536590158208-e9d0b1cbfb32?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Funilaria</span>
+                        <h4>Oficina 03</h4>
+                        <div class="model-sub">Funilaria &amp; Pintura</div>
+                        <div class="model-tags"><span>Cinza</span><span>Verde</span><span>Detalhado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout com galeria de antes/depois, serviços de funilaria e pintura, e orçamento rápido. Mostra a qualidade do trabalho.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- CONSULTORIAS & SERVIÇOS PROFISSIONAIS    -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="consultorias">
+            <div class="segment-header">
+                <i class="fas fa-chart-line"></i>
+                <h3>Consultorias &amp; Serviços Profissionais</h3>
+            </div>
+            <p class="segment-desc">Modelos com autoridade, cases, metodologia, depoimentos e formulários de contato.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a4a, #2a3f6a), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Empresarial</span>
+                        <h4>Consultoria 01</h4>
+                        <div class="model-sub">Consultoria Empresarial</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Profissional</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design institucional com ênfase em resultados, metodologia e equipe de especialistas. Atrai gestores e diretores.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1552581234-26160f608093?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">RH</span>
+                        <h4>Consultoria 02</h4>
+                        <div class="model-sub">Recursos Humanos &amp; Coaching</div>
+                        <div class="model-tags"><span>Laranja</span><span>Cinza</span><span>Humano</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em desenvolvimento humano, com depoimentos, programas e área para agendamento. Humaniza a marca.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Ambiental</span>
+                        <h4>Consultoria 03</h4>
+                        <div class="model-sub">Consultoria Ambiental</div>
+                        <div class="model-tags"><span>Verde</span><span>Branco</span><span>Sustentável</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design clean com foco em sustentabilidade, licenciamento e projetos ambientais. Posiciona como referência em gestão ambiental.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- MARKETING, AGÊNCIAS & DESIGN             -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="marketing">
+            <div class="segment-header">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Marketing, Agências &amp; Design</h3>
+            </div>
+            <p class="segment-desc">Modelos criativos, com portfólio, cases, serviços e depoimentos de clientes.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0f0c29, #302b63), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#6c5ce7;color:#fff;">Agência</span>
+                        <h4>Marketing 01</h4>
+                        <div class="model-sub">Agência Full Service</div>
+                        <div class="model-tags"><span>Roxo</span><span>Branco</span><span>Criativo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design moderno com portfólio de campanhas, cases e equipe criativa. Atraem marcas que buscam inovação.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1557804506-669a67965ba0?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Social</span>
+                        <h4>Marketing 02</h4>
+                        <div class="model-sub">Social Media &amp; Conteúdo</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Cinza</span><span>Engajador</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em gestão de redes sociais, com calendário, exemplos de posts e cases. Mostra resultados e engajamento.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0), url('https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80') center/cover; color: #1a1a2e;">
+                        <span class="model-badge" style="background:#2d2d44;color:#fff;">Design</span>
+                        <h4>Marketing 03</h4>
+                        <div class="model-sub" style="color:#333;">Design &amp; Identidade Visual</div>
+                        <div class="model-tags"><span>Branco</span><span>Preto</span><span>Minimalista</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout limpo com portfólio de design, identidade visual, branding e depoimentos. Valoriza a criatividade e a estética.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- SAÚDE (nutrição, fisioterapia, etc.)      -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="saude">
+            <div class="segment-header">
+                <i class="fas fa-notes-medical"></i>
+                <h3>Saúde &amp; Bem-estar (Nutrição, Fisioterapia, etc.)</h3>
+            </div>
+            <p class="segment-desc">Modelos especializados para profissionais da saúde, com agenda, serviços e depoimentos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d6a4f, #52b788), url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#52b788;color:#0f172a;">Nutrição</span>
+                        <h4>Saúde 01</h4>
+                        <div class="model-sub">Nutrição &amp; Dietética</div>
+                        <div class="model-tags"><span>Verde</span><span>Branco</span><span>Equilibrado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design fresco e natural, com planos alimentares, receitas e agendamento. Atrai pessoas que buscam saúde e bem-estar.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Fisioterapia</span>
+                        <h4>Saúde 02</h4>
+                        <div class="model-sub">Fisioterapia &amp; Reabilitação</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Movimento</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout com ênfase em tratamentos, exercícios, depoimentos e área para contato. Transmite confiança e cuidado.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #4a2a3a, #6b3f52), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Fono</span>
+                        <h4>Saúde 03</h4>
+                        <div class="model-sub">Fonoaudiologia</div>
+                        <div class="model-tags"><span>Rosa</span><span>Cinza</span><span>Acolhedor</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design suave com foco em terapia da fala, atendimento infantil e adulto, e depoimentos. Transmite acolhimento e especialização.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- BELEZA (estética, maquiagem, etc.)        -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="beleza">
+            <div class="segment-header">
+                <i class="fas fa-spa"></i>
+                <h3>Beleza, Estética &amp; Harmonização</h3>
+            </div>
+            <p class="segment-desc">Modelos elegantes, com galeria de procedimentos, depoimentos e agendamento online.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d1b1b, #4a2a2a), url('https://images.unsplash.com/photo-1519415389961-4b0fc49f7c9b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#2d1b1b;">Estética</span>
+                        <h4>Beleza 01</h4>
+                        <div class="model-sub">Clínica de Estética</div>
+                        <div class="model-tags"><span>Bordô</span><span>Dourado</span><span>Luxo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com ênfase em procedimentos estéticos, equipamentos e resultados. Atrai clientes exigentes.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">Maquiagem</span>
+                        <h4>Beleza 02</h4>
+                        <div class="model-sub">Maquiagem &amp; Makeup</div>
+                        <div class="model-tags"><span>Laranja</span><span>Branco</span><span>Artístico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em portfólio de makes, dicas, tutoriais e agendamento para eventos. Atraem noivas e clientes de festas.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0), url('https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&q=80') center/cover; color: #1a1a2e;">
+                        <span class="model-badge" style="background:#8e44ad;color:#fff;">Harmonização</span>
+                        <h4>Beleza 03</h4>
+                        <div class="model-sub" style="color:#333;">Harmonização Facial</div>
+                        <div class="model-tags"><span>Branco</span><span>Roxo</span><span>Premium</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design clean com foco em procedimentos de harmonização, com galeria de cases e depoimentos. Transmite segurança e resultado.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- EVENTOS & FESTAS                         -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="eventos">
+            <div class="segment-header">
+                <i class="fas fa-calendar-check"></i>
+                <h3>Eventos, Festas &amp; Cerimoniais</h3>
+            </div>
+            <p class="segment-desc">Modelos para organizadores de eventos, buffets, fotógrafos, DJs e espaços para festas.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Casamentos</span>
+                        <h4>Eventos 01</h4>
+                        <div class="model-sub">Cerimonial &amp; Casamentos</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Romântico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design elegante com galeria de eventos, depoimentos e pacotes de serviços. Atrai noivos e organizadores.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d1b1b, #4a2a2a), url('https://images.unsplash.com/photo-1530023367847-a683933f4172?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Buffet</span>
+                        <h4>Eventos 02</h4>
+                        <div class="model-sub">Buffet &amp; Gastronomia</div>
+                        <div class="model-tags"><span>Bordô</span><span>Dourado</span><span>Saboroso</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em cardápios, opções de buffet, depoimentos e orçamento rápido. Destaca a qualidade da gastronomia.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0f0c29, #302b63), url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#6c5ce7;color:#fff;">Fotografia</span>
+                        <h4>Eventos 03</h4>
+                        <div class="model-sub">Fotografia &amp; Filmagem</div>
+                        <div class="model-tags"><span>Roxo</span><span>Preto</span><span>Criativo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Portfólio visual impactante, com galeria, depoimentos e pacotes de serviços. Atrai clientes que buscam recordações únicas.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- TRANSPORTE & LOGÍSTICA                   -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="transporte">
+            <div class="segment-header">
+                <i class="fas fa-truck"></i>
+                <h3>Transporte, Logística &amp; Mudanças</h3>
+            </div>
+            <p class="segment-desc">Modelos com rastreamento, serviços, frota, depoimentos e orçamento online.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a2a;">Cargas</span>
+                        <h4>Transporte 01</h4>
+                        <div class="model-sub">Transporte de Cargas</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Cinza</span><span>Robusto</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design com destaque para frota, serviços e área para cotação de frete. Atrai empresas que precisam de logística.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Mudanças</span>
+                        <h4>Transporte 02</h4>
+                        <div class="model-sub">Mudanças Residenciais</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Organizado</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em mudanças, com checklist, depoimentos e orçamento personalizado. Facilita a vida de quem se muda.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Logística</span>
+                        <h4>Transporte 03</h4>
+                        <div class="model-sub">Logística &amp; Distribuição</div>
+                        <div class="model-tags"><span>Verde</span><span>Cinza</span><span>Eficiente</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design profissional com áreas de rastreamento, serviços e cases de sucesso. Posiciona como referência em logística.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- COMÉRCIO (lojas, e-commerce, etc.)        -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="comercio">
+            <div class="segment-header">
+                <i class="fas fa-store"></i>
+                <h3>Comércio Varejista &amp; E-commerce</h3>
+            </div>
+            <p class="segment-desc">Modelos com vitrine de produtos, categorias, promoções e integração com carrinho de compras.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Moda</span>
+                        <h4>Comércio 01</h4>
+                        <div class="model-sub">Loja de Roupas</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Preto</span><span>Estiloso</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design moderno com vitrine de produtos, categorias e área de promoções. Atrai fashionistas e compradores online.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d6a4f, #52b788), url('https://images.unsplash.com/photo-1556742031-c6961e8560b0?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#52b788;color:#0f172a;">Alimentação</span>
+                        <h4>Comércio 02</h4>
+                        <div class="model-sub">Mercado &amp; Empório</div>
+                        <div class="model-tags"><span>Verde</span><span>Branco</span><span>Natural</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em produtos alimentícios, com destaque para ofertas e categorias. Atrai consumidores conscientes.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a2e, #16213e), url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e94560;color:#fff;">E-commerce</span>
+                        <h4>Comércio 03</h4>
+                        <div class="model-sub">Loja Virtual</div>
+                        <div class="model-tags"><span>Escuro</span><span>Vermelho</span><span>Digital</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout otimizado para e-commerce, com carrinho, checkout e integração com redes sociais. Pronto para vender online.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- INDÚSTRIA & DISTRIBUIÇÃO                 -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="industria">
+            <div class="segment-header">
+                <i class="fas fa-industry"></i>
+                <h3>Indústria, Distribuição &amp; Atacado</h3>
+            </div>
+            <p class="segment-desc">Modelos com foco em processos produtivos, catálogos, certificações e B2B.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a2a;">Fábrica</span>
+                        <h4>Indústria 01</h4>
+                        <div class="model-sub">Indústria Metalúrgica</div>
+                        <div class="model-tags"><span>Cinza</span><span>Amarelo</span><span>Robusto</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design com forte presença de produtos e processos, ideal para indústrias. Transmite capacidade e qualidade.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Distribuidor</span>
+                        <h4>Indústria 02</h4>
+                        <div class="model-sub">Distribuição &amp; Logística</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Eficiente</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em distribuição, com catálogo de produtos e área para pedidos B2B. Facilita o trabalho de compradores corporativos.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Atacado</span>
+                        <h4>Indústria 03</h4>
+                        <div class="model-sub">Atacado &amp; Representação</div>
+                        <div class="model-tags"><span>Verde</span><span>Cinza</span><span>Comercial</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design com catálogo de produtos, condições comerciais e contato para vendas. Atrai revendedores e parceiros.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- PROFISSIONAIS AUTÔNOMOS                  -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="autonomos">
+            <div class="segment-header">
+                <i class="fas fa-user-tie"></i>
+                <h3>Profissionais Autônomos &amp; Liberais</h3>
+            </div>
+            <p class="segment-desc">Modelos para médicos, advogados, arquitetos, contadores, corretores, psicólogos e muito mais.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Médico</span>
+                        <h4>Autônomo 01</h4>
+                        <div class="model-sub">Médico Especialista</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Confiável</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design profissional com área para agendamento, especialidades e depoimentos. Atrai pacientes que buscam confiança.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d4059, #3b4a5e), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Advogado</span>
+                        <h4>Autônomo 02</h4>
+                        <div class="model-sub">Advocacia &amp; Direito</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Cinza</span><span>Autoridade</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em áreas do direito, casos de sucesso e contato para consultas. Transmite autoridade e experiência.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Arquiteto</span>
+                        <h4>Autônomo 03</h4>
+                        <div class="model-sub">Arquitetura &amp; Design</div>
+                        <div class="model-tags"><span>Verde</span><span>Branco</span><span>Criativo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Portfólio de projetos, serviços de arquitetura e contato para orçamentos. Atrai clientes que valorizam design.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- ORGANIZAÇÕES (ONGs, igrejas, clubes)      -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="organizacoes">
+            <div class="segment-header">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Organizações, Igrejas, ONGs &amp; Clubes</h3>
+            </div>
+            <p class="segment-desc">Modelos com foco em missão, eventos, transparência, doações e comunidade.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a4a, #2a3f6a), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">ONG</span>
+                        <h4>Organização 01</h4>
+                        <div class="model-sub">ONG &amp; Causa Social</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Solidário</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design com destaque para projetos, transparência e área de doações. Atrai doadores e voluntários.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d1b1b, #4a2a2a), url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#2d1b1b;">Igreja</span>
+                        <h4>Organização 02</h4>
+                        <div class="model-sub">Igreja &amp; Comunidade</div>
+                        <div class="model-tags"><span>Bordô</span><span>Dourado</span><span>Fé</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Calendário de eventos, mensagens, área de doações e contato pastoral. Fortalece a comunidade de fé.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#27ae60;color:#fff;">Clube</span>
+                        <h4>Organização 03</h4>
+                        <div class="model-sub">Clube &amp; Associação</div>
+                        <div class="model-tags"><span>Verde</span><span>Cinza</span><span>Comunitário</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em associados, eventos, estrutura e benefícios do clube. Atrai novos membros.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- SEGURANÇA                                 -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="seguranca">
+            <div class="segment-header">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Segurança, Vigilância &amp; Monitoramento</h3>
+            </div>
+            <p class="segment-desc">Modelos para empresas de segurança, portaria, vigilância, alarmes e CFTV.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a1a, #2d2d2d), url('https://images.unsplash.com/photo-1558618666-fcd25c85f0b2?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e74c3c;color:#fff;">Vigilância</span>
+                        <h4>Segurança 01</h4>
+                        <div class="model-sub">Vigilância 24h</div>
+                        <div class="model-tags"><span>Preto</span><span>Vermelho</span><span>Seguro</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout robusto com destaque para serviços de vigilância e monitoramento. Transmite segurança e confiabilidade.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1558618666-fcd25c85f0b2?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">CFTV</span>
+                        <h4>Segurança 02</h4>
+                        <div class="model-sub">Sistemas de CFTV</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Tecnológico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em instalação e monitoramento de câmeras, com área para projetos. Atraem empresas que buscam tecnologia.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0a192f, #172a45), url('https://images.unsplash.com/photo-1558618666-fcd25c85f0b2?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#64ffda;color:#0a192f;">Alarmes</span>
+                        <h4>Segurança 03</h4>
+                        <div class="model-sub">Alarmes &amp; Cercas Elétricas</div>
+                        <div class="model-tags"><span>Dark</span><span>Ciano</span><span>Protegido</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design moderno com ênfase em sistemas de alarme e cercas elétricas. Transmite inovação em segurança.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- LIMPEZA & HIGIENIZAÇÃO                   -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="limpeza">
+            <div class="segment-header">
+                <i class="fas fa-broom"></i>
+                <h3>Limpeza, Higienização &amp; Dedetização</h3>
+            </div>
+            <p class="segment-desc">Modelos para empresas de limpeza, higienização de estofados, dedetização e controle de pragas.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a3a, #2b5a4a), url('https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#1e3a3a;">Residencial</span>
+                        <h4>Limpeza 01</h4>
+                        <div class="model-sub">Limpeza Residencial</div>
+                        <div class="model-tags"><span>Verde</span><span>Amarelo</span><span>Limpo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design clean com serviços, pacotes e depoimentos de clientes. Atraem famílias que buscam conforto.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Empresarial</span>
+                        <h4>Limpeza 02</h4>
+                        <div class="model-sub">Limpeza Comercial</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Profissional</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em limpeza de escritórios, condomínios e empresas, com planos personalizados. Atraem gestores.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d2d2d, #4a4a4a), url('https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e67e22;color:#fff;">Dedetização</span>
+                        <h4>Limpeza 03</h4>
+                        <div class="model-sub">Dedetização &amp; Controle de Pragas</div>
+                        <div class="model-tags"><span>Cinza</span><span>Laranja</span><span>Eficaz</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout com serviços especializados, certificações e orçamento rápido. Atraem donos de imóveis e empresas.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- AGROPECUÁRIA & AGRONEGÓCIO               -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="agro">
+            <div class="segment-header">
+                <i class="fas fa-tractor"></i>
+                <h3>Agropecuária, Máquinas &amp; Agronegócio</h3>
+            </div>
+            <p class="segment-desc">Modelos para produtores rurais, agropecuárias, máquinas agrícolas, irrigação e insumos.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d6a4f, #52b788), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#52b788;color:#0f172a;">Produtor</span>
+                        <h4>Agro 01</h4>
+                        <div class="model-sub">Produtor Rural</div>
+                        <div class="model-tags"><span>Verde</span><span>Amarelo</span><span>Campo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design rústico e moderno, com destaque para produtos, safras e sustentabilidade. Atrai compradores e parceiros.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a2a, #2d3f3f), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a2a;">Máquinas</span>
+                        <h4>Agro 02</h4>
+                        <div class="model-sub">Máquinas Agrícolas</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Cinza</span><span>Potente</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Vitrine de máquinas, implementos e serviços, com orçamento e peças. Atraem produtores rurais.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Irrigação</span>
+                        <h4>Agro 03</h4>
+                        <div class="model-sub">Sistemas de Irrigação</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Técnico</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em soluções de irrigação, projetos e eficiência hídrica. Atraem agricultores que buscam tecnologia.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- TELECOMUNICAÇÕES                         -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="telecom">
+            <div class="segment-header">
+                <i class="fas fa-wifi"></i>
+                <h3>Telecomunicações, Provedores &amp; Fibra Óptica</h3>
+            </div>
+            <p class="segment-desc">Modelos para provedores de internet, telefonia, fibra óptica e soluções de conectividade.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0a192f, #172a45), url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#64ffda;color:#0a192f;">Provedor</span>
+                        <h4>Telecom 01</h4>
+                        <div class="model-sub">Provedor de Internet</div>
+                        <div class="model-tags"><span>Dark</span><span>Ciano</span><span>Alta velocidade</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design moderno com planos, velocidade e área para cobertura. Atraem clientes residenciais e empresariais.</p>
+                        <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Fibra</span>
+                        <h4>Telecom 02</h4>
+                        <div class="model-sub">Fibra Óptica</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Alta performance</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em conectividade empresarial e residencial, com diferenciais técnicos. Atraem clientes exigentes.</p>
+                        <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a1a2e, #16213e), url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#e94560;color:#fff;">Telefonia</span>
+                        <h4>Telecom 03</h4>
+                        <div class="model-sub">Telefonia &amp; VoIP</div>
+                        <div class="model-tags"><span>Escuro</span><span>Vermelho</span><span>Comunicação</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Layout com planos de telefonia, PBX e integração com sistemas. Atraem empresas que buscam eficiência.</p>
+                        <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- TURISMO & HOSPITALIDADE                  -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="turismo">
+            <div class="segment-header">
+                <i class="fas fa-hotel"></i>
+                <h3>Turismo, Hotéis, Pousadas &amp; Agências</h3>
+            </div>
+            <p class="segment-desc">Modelos com galeria de acomodações, reservas, pacotes turísticos e avaliações.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f39c12;color:#1a2a3a;">Hotel</span>
+                        <h4>Turismo 01</h4>
+                        <div class="model-sub">Hotel &amp; Resort</div>
+                        <div class="model-tags"><span>Amarelo</span><span>Azul</span><span>Luxo</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com área para reservas, fotos e diferenciais. Atraem viajantes exigentes.</p>
+                        <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #2d6a4f, #52b788), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#52b788;color:#0f172a;">Pousada</span>
+                        <h4>Turismo 02</h4>
+                        <div class="model-sub">Pousada &amp; Hostel</div>
+                        <div class="model-tags"><span>Verde</span><span>Areia</span><span>Aconchegante</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Ambiente acolhedor, com detalhes sobre quartos, café da manhã e avaliações. Atraem viajantes em busca de conforto.</p>
+                        <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Agência</span>
+                        <h4>Turismo 03</h4>
+                        <div class="model-sub">Agência de Viagens</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Roteiros</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Foco em pacotes turísticos, roteiros e contato para personalização. Atraem viajantes que buscam experiências únicas.</p>
+                        <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================= -->
+        <!-- NICHOS DE ALTO VALOR                     -->
+        <!-- ========================================= -->
+        <div class="segment-block" id="nicho">
+            <div class="segment-header">
+                <i class="fas fa-gem"></i>
+                <h3>Nichos de Alto Valor (Premium)</h3>
+            </div>
+            <p class="segment-desc">Modelos para profissionais e empresas que atuam em segmentos com maior poder aquisitivo e exigência.</p>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1a2a3a, #2c3e50), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#f1c40f;color:#1a2a3a;">Legal Tech</span>
+                        <h4>Nicho 01</h4>
+                        <div class="model-sub">Escritórios &amp; Lawtechs</div>
+                        <div class="model-tags"><span>Dourado</span><span>Azul</span><span>Premium</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design sofisticado com foco em advocacia, lawtechs e serviços jurídicos digitais. Atrai clientes de alto padrão.</p>
+                        <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #0a192f, #172a45), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#64ffda;color:#0a192f;">Cibersegurança</span>
+                        <h4>Nicho 02</h4>
+                        <div class="model-sub">Segurança da Informação</div>
+                        <div class="model-tags"><span>Dark</span><span>Ciano</span><span>Seguro</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Visual impactante com foco em soluções de cibersegurança, LGPD e proteção de dados. Atraem empresas preocupadas com dados.</p>
+                        <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-preview" style="background: linear-gradient(135deg, #1e3a5f, #2b5a8a), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80') center/cover;">
+                        <span class="model-badge" style="background:#3498db;color:#fff;">Healthtech</span>
+                        <h4>Nicho 03</h4>
+                        <div class="model-sub">Clínicas &amp; Healthtechs</div>
+                        <div class="model-tags"><span>Azul</span><span>Branco</span><span>Inovador</span></div>
+                    </div>
+                    <div class="model-body">
+                        <p>Design moderno para clínicas de diagnóstico, telemedicina e healthtechs. Atrai investidores e pacientes.</p>
+                        <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Finalização -->
+        <div style="text-align:center; margin-top: 48px; padding: 32px; background: var(--white); border-radius: var(--radius); border: 1px solid var(--gray-200);">
+            <p style="font-size:1.1rem; font-weight:600; color: var(--primary);">
+                <i class="fas fa-plus-circle" style="color:var(--accent);"></i> Mais segmentos em breve
+            </p>
+            <p style="color: var(--gray-600); max-width: 500px; margin: 8px auto 0;">
+                Se você não encontrou seu nicho, entre em contato e criamos um modelo exclusivo para você.
+            </p>
+            <a href="https://wa.me/5551998883187" target="_blank" class="btn btn-primary" style="margin-top:16px;">
+                <i class="fab fa-whatsapp"></i> Solicite seu modelo
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section id="sobre" class="bg-light">
+    <div class="container">
+        <h2 class="section-title">Quem está por <span>trás</span> dos modelos</h2>
+        <div class="about-mini">
+            <img src="https://fabiowlademir.github.io/direito-ao-esquecimento/fabio.jpg" alt="Fábio Wlademir - Consultor em Tecnologia e Direito" />
+            <div class="info">
+                <h4>Fábio Wlademir</h4>
+                <p>Consultor em Tecnologia, IA e Soluções Web | 4º semestre – Direito (UNISINOS)<br />
+                Mais de 20 anos criando soluções digitais que geram resultados. Cada modelo é desenhado com foco em conversão, SEO, LGPD e experiência do usuário.</p>
+                <span class="tag"><i class="fas fa-check-circle"></i> 20+ anos de experiência</span>
+                <div class="counter">
+                    <div class="counter-item">
+                        <span class="number" id="counterProjects">0</span>
+                        <span class="label">projetos entregues</span>
+                    </div>
+                    <div class="counter-item">
+                        <span class="number" id="counterClients">0</span>
+                        <span class="label">clientes satisfeitos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTATO ===== -->
+<section id="contato">
+    <div class="container">
+        <h2 class="section-title">Vamos construir <span>juntos</span>?</h2>
+        <p class="section-sub">Escolha um modelo ou peça uma personalização completa. Atendimento rápido e consultoria especializada.</p>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h4><i class="fas fa-address-card" style="color:var(--accent);margin-right:8px;"></i> Fábio Wlademir</h4>
+                <div class="info-item"><i class="fas fa-user-graduate"></i><div><strong>Formação</strong><br />Tecnologia da Informação<br />4º semestre – Direito (UNISINOS)</div></div>
+                <div class="info-item"><i class="fas fa-phone"></i><div><strong>WhatsApp</strong><br /><a href="https://wa.me/5551998883187" target="_blank" style="color:var(--primary);font-weight:600;">(51) 9988-83187</a></div></div>
+                <div class="info-item"><i class="fas fa-envelope"></i><div><strong>E-mail</strong><br /><a href="mailto:fabiowlademirrs@gmail.com" style="color:var(--primary);font-weight:600;">fabiowlademirrs@gmail.com</a></div></div>
+                <div class="info-item"><i class="fas fa-map-pin"></i><div><strong>Atendimento</strong><br />Sapucaia do Sul – RS (presencial e remoto)</div></div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/fabiowlademir/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/FabioWlademir" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.youtube.com/@fabiowlademirrs" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/fabiowlademirrs" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://fabiowlademir.github.io/" target="_blank" aria-label="Portfólio"><i class="fas fa-globe"></i></a>
+                </div>
+            </div>
+
+            <!-- Formulário com Formspree (substitua SEU_ID pelo seu ID) -->
+            <form class="contact-form" action="https://formspree.io/f/SEU_ID" method="POST">
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="_replyto" required placeholder="seu@email.com" />
+                </div>
+                <div class="form-group">
+                    <label for="telefone">WhatsApp / Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999" />
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" required placeholder="Fale sobre seu projeto, dúvidas ou solicite um orçamento..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;"><i class="fas fa-paper-plane"></i> Enviar mensagem</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h5>Fábio Wlademir</h5>
+                <p style="font-size:0.85rem;max-width:320px;">Consultor em Tecnologia, IA e Soluções Web | Especialista em sites para diversos segmentos.</p>
+                <p style="font-size:0.8rem;margin-top:8px;color:var(--accent);"><i class="fas fa-gavel"></i> 20+ anos de experiência | 4º semestre Direito – UNISINOS</p>
+            </div>
+            <div>
+                <h5>Links rápidos</h5>
+                <a href="#segmentos">Segmentos</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+                <a href="https://f2ti.blogspot.com/" target="_blank">Blog</a>
+            </div>
+            <div>
+                <h5>Segmentos</h5>
+                <a href="#academias">Academias</a>
+                <a href="#clinicas">Clínicas</a>
+                <a href="#ti">Tecnologia</a>
+                <a href="#restaurantes">Restaurantes</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fábio Wlademir · Consultor em Tecnologia, IA e Soluções Web</p>
+            <div class="credit">
+                <span><i class="fas fa-code"></i> Desenvolvido com </span>
+                <a href="https://fabiowlademir.github.io/" target="_blank">Fábio Wlademir</a>
+                <span>·</span>
+                <a href="https://www.linkedin.com/in/fabiowlademir/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/FabioWlademir" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/fabiowlademirrs" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT ===== -->
+<a href="https://wa.me/5551998883187?text=Olá%20Fábio%2C%20vim%20do%20site%20de%20modelos%20por%20segmento%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>Fale agora</span>
+</a>
+
+<!-- ===== MODAL LEAD MAGNET ===== -->
+<div id="leadModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeModal">&times;</span>
+        <h3>📘 Baixe nosso ebook gratuito</h3>
+        <p>Descubra os <strong>10 passos essenciais</strong> para escolher o site ideal para seu negócio e alavancar suas vendas.</p>
+        <form action="https://formspree.io/f/SEU_ID" method="POST">
+            <input type="email" name="email" placeholder="Seu melhor e-mail" required />
+            <button type="submit" class="btn btn-primary">Quero o ebook!</button>
+        </form>
+    </div>
+</div>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+    // Filtro de segmentos
+    document.getElementById('searchInput').addEventListener('keyup', function() {
+        const filter = this.value.toLowerCase().trim();
+        const blocks = document.querySelectorAll('.segment-block');
+        blocks.forEach(block => {
+            const title = block.querySelector('.segment-header h3').textContent.toLowerCase();
+            if (title.includes(filter)) {
+                block.style.display = '';
+            } else {
+                block.style.display = 'none';
+            }
+        });
+    });
+
+    // Contador animado
+    function animateCounter(id, target, suffix = '') {
+        let current = 0;
+        const el = document.getElementById(id);
+        const increment = Math.ceil(target / 60);
+        const interval = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+                current = target;
+                clearInterval(interval);
+            }
+            el.textContent = current + suffix;
+        }, 30);
+    }
+
+    // Inicia contadores quando a seção "Sobre" estiver visível
+    const aboutSection = document.getElementById('sobre');
+    let counted = false;
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !counted) {
+                counted = true;
+                animateCounter('counterProjects', 52, '+');
+                animateCounter('counterClients', 48, '+');
+            }
+        });
+    }, { threshold: 0.3 });
+    observer.observe(aboutSection);
+
+    // Modal lead magnet (aparece após 5 segundos)
+    setTimeout(() => {
+        document.getElementById('leadModal').classList.add('active');
+    }, 5000);
+
+    // Fechar modal
+    document.getElementById('closeModal').addEventListener('click', function() {
+        document.getElementById('leadModal').classList.remove('active');
+    });
+    window.addEventListener('click', function(event) {
+        const modal = document.getElementById('leadModal');
+        if (event.target === modal) {
+            modal.classList.remove('active');
+        }
+    });
+
+    // Fechar menu mobile
+    document.addEventListener('DOMContentLoaded', function() {
+        const checkbox = document.getElementById('menu-checkbox');
+        const links = document.querySelectorAll('.nav-menu a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                checkbox.checked = false;
+            });
+        });
+    });
+
+    // Máscara simples para telefone (opcional)
+    document.getElementById('telefone').addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.length > 11) value = value.slice(0, 11);
+        if (value.length > 6) {
+            value = '(' + value.slice(0, 2) + ') ' + value.slice(2, 7) + '-' + value.slice(7);
+        } else if (value.length > 2) {
+            value = '(' + value.slice(0, 2) + ') ' + value.slice(2);
+        }
+        e.target.value = value;
+    });
+</script>
+
+</body>
+</html>
